@@ -11,10 +11,10 @@
 
 ## Начало работы
 
-1. Создайте личную приватную копию через Use this template → Create a new repository. Название: `java-oracle-start`, ветка `main`.
+1. Создайте личную приватную копию через Use this template → Create a new repository. Название: `java-oracle-start`, ветка `para1_02122026`.
 2. Пригласите преподавателя в репозиторий, согласовав его аккаунт. Заполните карточку выше.
 3. Клонируйте свою копию через IntelliJ IDEA → Get from VCS. Установите JDK 25 (для первых занятий допустим 21).
-4. Откройте `practice/01-hello-java/Main.java`, установите Project SDK и запустите main. Подробности: [SETUP](docs/SETUP.md).
+4. Откройте `practice/01-hello-java/Main.java`, установите Project SDK и запустите para1_02122026. Подробности: [SETUP](docs/SETUP.md).
 5. Установите [Universal Trainer App](https://github.com/apps/universal-trainer/installations/new) только в этот репозиторий. [Правила сдачи](docs/SUBMIT.md).
 
 | Папка | Содержание |
